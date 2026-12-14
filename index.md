@@ -164,7 +164,8 @@ I also reviewed submissions for CAA (2026, 2027), Kiel Conference (2025), deRSE 
 
 ## Education
 
-- **PhD in Computer Science** · Kiel University · March 2024–present
-- **M.Sc. in Computer Science** · Kiel University · April 2021–February 2024  
-  Grade 1.0. Best Degree of the Degree Program across Summer 2023 and Winter 2023/24.
-- **B.Sc. in Computer Science** · Kiel University · October 2017–March 2021 · Grade 1.4
+- **PhD in Computer Science** · Kiel University · March 2024 – present
+- **M.Sc. in Computer Science** · Kiel University · April 2021 – February 2024  
+  Grade 1.0 · Best Degree Computer Science Degree Summer 2023 – Winter 2023/24
+- **B.Sc. in Computer Science** · Kiel University · October 2017–March 2021  
+  Grade 1.4
