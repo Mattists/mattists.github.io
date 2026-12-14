@@ -12,7 +12,6 @@ layout: default
     margin-bottom: 0;
     opacity: 1;
   }
-
   .profile-intro {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(8rem, 11rem);
@@ -123,25 +122,31 @@ We use Wikidata to capture context around traffic sensors, such as nearby points
 - Lifting Heritage Data Integration to the Next Level with Heterogeneous Information Networks  
   **M. thor Straten**, S. Strohm, M. Renz · *CHNT 2024* (in press)
 
-## Teaching & Supervision
+## Teaching
 {: #teaching}
 
-### Teaching
+### Courses
 
-- **Master's Seminar in Data Science** · Winter 2025/26, Summer 2026, Winter 2026/27
-- **Bachelor's Seminar in Data Science** · Summer 2025, Winter 2025/26, Summer 2026, Winter 2026/27
-- **Master's Project in Data Science and Data Mining** · Summer 2025  
-  *A Live Foosball Commentary System Using Computer Vision, Markov Models, and Large Language Models*
+- **Winter 2026/27**
+  - **Bachelor's Seminar** - Data Science
+  - **Master's Seminar** - Data Science
+- **Summer 2026**
+  - **Bachelor's Seminar** - Data Science
+  - **Master's Seminar** - Data Science
+- **Winter 2025/26**
+  - **Bachelor's Seminar** - Data Science
+  - **Master's Seminar** - Data Science
+- **Summer 2025**
+  - **Bachelor's Seminar** - Data Science
+  - **Master's Project** - Data Science and Data Mining: *A Live Foosball Commentary System Using Computer Vision, Markov Models, and Large Language Models*
 
 ### Thesis Co-Supervision
 
-Co-supervised with Prof. Dr. Matthias Renz.
-
-- **Bachelor's thesis** · Winter 2026/27 · *Typed Graphlet Counting in the NFDI4Objects Knowledge Graph*
-- **Master's thesis** · Summer 2026 · *Efficient Graphlet Counting in Heterogeneous Information Networks*
-- **Bachelor's thesis** · Summer 2026 · *Network Motif Discovery in Heterogeneous Information Networks*
-- **Bachelor's thesis** · Summer 2026 · *Bridging RDF-Based Knowledge Graphs and Heterogeneous Information Networks*
-- **Master's thesis** · Winter 2025/26 · *Integrating Grid-Based Proximity and Indexing for Spatially-Aware PathSim Queries*
+- **Bachelor's thesis** · Winter 2026/27: *Typed Graphlet Counting in the NFDI4Objects Knowledge Graph*
+- **Master's thesis** · Summer 2026: *Efficient Graphlet Counting in Heterogeneous Information Networks*
+- **Bachelor's thesis** · Summer 2026: *Network Motif Discovery in Heterogeneous Information Networks*
+- **Bachelor's thesis** · Summer 2026: *Bridging RDF-Based Knowledge Graphs and Heterogeneous Information Networks*
+- **Master's thesis** · Winter 2025/26: *Integrating Grid-Based Proximity and Indexing for Spatially-Aware PathSim Queries*
 
 ## Academic Service
 
