@@ -130,13 +130,13 @@ We use Wikidata to capture context around traffic sensors, such as nearby points
 - **Winter 2026/27**
   - **Bachelor's Seminar** - Data Science
   - **Master's Seminar** - Data Science
-- **Summer 2026**
+- Summer 2026
   - **Bachelor's Seminar** - Data Science
   - **Master's Seminar** - Data Science
-- **Winter 2025/26**
+- Winter 2025/26
   - **Bachelor's Seminar** - Data Science
   - **Master's Seminar** - Data Science
-- **Summer 2025**
+- Summer 2025
   - **Bachelor's Seminar** - Data Science
   - **Master's Project** - Data Science and Data Mining: *A Live Foosball Commentary System Using Computer Vision, Markov Models, and Large Language Models*
 
