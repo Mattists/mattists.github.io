@@ -142,6 +142,7 @@ We use Wikidata to capture context around traffic sensors, such as nearby points
 
 ### Thesis Co-Supervision
 
+- **Master's thesis** · Winter 2026/27: *Analysis of Habitat Drivers for Macrophytes in the Osterseen Lake District based on Hypothesis Testing in Spatial Knowledge Graphs*
 - **Bachelor's thesis** · Winter 2026/27: *Typed Graphlet Counting in the NFDI4Objects Knowledge Graph*
 - **Master's thesis** · Summer 2026: *Efficient Graphlet Counting in Heterogeneous Information Networks*
 - **Bachelor's thesis** · Summer 2026: *Network Motif Discovery in Heterogeneous Information Networks*
